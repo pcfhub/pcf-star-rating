@@ -32,6 +32,11 @@ it is fully operable from the keyboard.
   variable, and Windows high contrast mode is handled explicitly.
 - **It is a standard control, not a React one.** The bundle is under 20 KB and
   carries no framework, so it loads on older platform versions too.
+- **It is not the column's *Star Rating* setting.** Dataverse's [custom column
+  visualizations](https://learn.microsoft.com/power-apps/maker/data-platform/column-visualizations-grids)
+  (preview) draw stars in the cells of every grid and view that shows the
+  column. This control is the form's: the place a user sets the value. The two
+  can sit on the same column, one in the views and one on the form.
 
 ## What it works with
 
